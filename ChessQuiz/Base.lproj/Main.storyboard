@@ -1,0 +1,247 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="25408" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="cFi-ZI-yQ4">
+    <device id="retina6_9" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="25407"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <scenes>
+        <!--Questao View Controller-->
+        <scene sceneID="D4d-Da-Bcn">
+            <objects>
+                <viewController id="dER-uz-is1" customClass="QuestaoViewController" customModule="ChessQuiz" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="6e8-EN-hDa">
+                        <rect key="frame" x="0.0" y="0.0" width="440" height="894"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="l4q-gS-TkC">
+                                <rect key="frame" x="29" y="200.66666666666666" width="382" height="51"/>
+                                <color key="backgroundColor" red="0.45490196078431372" green="0.19607843137254902" blue="1" alpha="1" colorSpace="calibratedRGB"/>
+                                <constraints>
+                                    <constraint firstAttribute="width" constant="382" id="5dR-Pj-qRY"/>
+                                    <constraint firstAttribute="height" constant="51" id="Ljb-ti-v95"/>
+                                </constraints>
+                                <color key="tintColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="plain" title="Resposta 1" buttonSize="large"/>
+                                <connections>
+                                    <action selector="respostaBotaoPressionado:" destination="dER-uz-is1" eventType="touchUpInside" id="8Mf-ER-kUD"/>
+                                </connections>
+                            </button>
+                            <button opaque="NO" tag="1" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="3vr-zp-g4B">
+                                <rect key="frame" x="29" y="270.66666666666669" width="382" height="51"/>
+                                <color key="backgroundColor" red="0.4549019608" green="0.1960784314" blue="1" alpha="1" colorSpace="calibratedRGB"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="51" id="MJf-yT-GeE"/>
+                                    <constraint firstAttribute="width" constant="382" id="SVc-V4-Jwj"/>
+                                </constraints>
+                                <color key="tintColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="plain" title="Resposta 2" buttonSize="large"/>
+                                <connections>
+                                    <action selector="respostaBotaoPressionado:" destination="dER-uz-is1" eventType="touchUpInside" id="KAp-kc-cbB"/>
+                                </connections>
+                            </button>
+                            <button opaque="NO" tag="2" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="ECw-sW-2YB">
+                                <rect key="frame" x="29" y="341.66666666666669" width="382" height="51"/>
+                                <color key="backgroundColor" red="0.4549019608" green="0.1960784314" blue="1" alpha="1" colorSpace="calibratedRGB"/>
+                                <constraints>
+                                    <constraint firstAttribute="width" constant="382" id="L6d-j4-zt5"/>
+                                    <constraint firstAttribute="height" constant="51" id="f84-ll-EVO"/>
+                                </constraints>
+                                <color key="tintColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="plain" title="Resposta 3" buttonSize="large"/>
+                                <connections>
+                                    <action selector="respostaBotaoPressionado:" destination="dER-uz-is1" eventType="touchUpInside" id="dja-kp-nVO"/>
+                                </connections>
+                            </button>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" misplaced="YES" text="Pergunta" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="2" baselineAdjustment="alignBaselines" adjustsFontForContentSizeCategory="YES" adjustsFontSizeToFit="NO" preferredMaxLayoutWidth="348" translatesAutoresizingMaskIntoConstraints="NO" id="ZgT-fY-hUj">
+                                <rect key="frame" x="50" y="77" width="453" height="91"/>
+                                <constraints>
+                                    <constraint firstAttribute="width" constant="419" id="DE8-Xq-a47"/>
+                                    <constraint firstAttribute="height" constant="91" id="ExX-eM-7dx"/>
+                                </constraints>
+                                <fontDescription key="fontDescription" style="UICTFontTextStyleTitle1"/>
+                                <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="x43-nO-rvy"/>
+                        <color key="backgroundColor" red="0.296875" green="0.1301269531" blue="0.7309570312" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                        <constraints>
+                            <constraint firstItem="l4q-gS-TkC" firstAttribute="top" secondItem="ZgT-fY-hUj" secondAttribute="bottom" constant="30" id="2RI-3L-NiK"/>
+                            <constraint firstItem="3vr-zp-g4B" firstAttribute="top" secondItem="l4q-gS-TkC" secondAttribute="bottom" constant="19" id="HRV-vz-ntf"/>
+                            <constraint firstItem="ECw-sW-2YB" firstAttribute="leading" secondItem="x43-nO-rvy" secondAttribute="leading" constant="29" id="Q0V-Se-5yj"/>
+                            <constraint firstItem="x43-nO-rvy" firstAttribute="trailing" secondItem="l4q-gS-TkC" secondAttribute="trailing" constant="65" id="QNR-KK-NVd"/>
+                            <constraint firstItem="l4q-gS-TkC" firstAttribute="top" secondItem="ZgT-fY-hUj" secondAttribute="bottom" constant="30" id="RH5-9m-U9U"/>
+                            <constraint firstItem="x43-nO-rvy" firstAttribute="trailing" secondItem="ECw-sW-2YB" secondAttribute="trailing" constant="65" id="RNG-xk-Q2D"/>
+                            <constraint firstItem="ZgT-fY-hUj" firstAttribute="top" secondItem="x43-nO-rvy" secondAttribute="top" constant="112" id="SdB-lD-9Wd"/>
+                            <constraint firstItem="ZgT-fY-hUj" firstAttribute="leading" secondItem="x43-nO-rvy" secondAttribute="leading" constant="38" id="TNP-Gz-lPo"/>
+                            <constraint firstItem="3vr-zp-g4B" firstAttribute="top" secondItem="l4q-gS-TkC" secondAttribute="bottom" constant="19" id="U6c-cW-fgz"/>
+                            <constraint firstAttribute="trailing" secondItem="ZgT-fY-hUj" secondAttribute="trailing" constant="-17" id="XW9-Ql-w0B"/>
+                            <constraint firstItem="ZgT-fY-hUj" firstAttribute="leading" secondItem="x43-nO-rvy" secondAttribute="leading" constant="64" id="YmZ-Pv-OMV"/>
+                            <constraint firstItem="l4q-gS-TkC" firstAttribute="leading" secondItem="x43-nO-rvy" secondAttribute="leading" constant="29" id="aII-nW-2fd"/>
+                            <constraint firstItem="x43-nO-rvy" firstAttribute="bottom" secondItem="ECw-sW-2YB" secondAttribute="bottom" constant="418" id="abo-wY-wll"/>
+                            <constraint firstItem="ECw-sW-2YB" firstAttribute="top" secondItem="3vr-zp-g4B" secondAttribute="bottom" constant="20" id="dK2-7e-YKq"/>
+                            <constraint firstItem="x43-nO-rvy" firstAttribute="trailing" secondItem="ZgT-fY-hUj" secondAttribute="trailing" constant="64" id="hNr-Vp-VgO"/>
+                            <constraint firstItem="x43-nO-rvy" firstAttribute="trailing" secondItem="3vr-zp-g4B" secondAttribute="trailing" constant="65" id="jLk-Es-5hl"/>
+                            <constraint firstItem="ZgT-fY-hUj" firstAttribute="top" secondItem="x43-nO-rvy" secondAttribute="top" constant="75" id="kWV-cb-Jn7"/>
+                            <constraint firstItem="ECw-sW-2YB" firstAttribute="top" secondItem="3vr-zp-g4B" secondAttribute="bottom" constant="20" id="xGw-md-le3"/>
+                            <constraint firstItem="3vr-zp-g4B" firstAttribute="leading" secondItem="x43-nO-rvy" secondAttribute="leading" constant="29" id="zKK-w1-Oir"/>
+                        </constraints>
+                    </view>
+                    <navigationItem key="navigationItem" id="0GX-ZO-n5w"/>
+                    <connections>
+                        <outlet property="tituloQuestaoLabel" destination="ZgT-fY-hUj" id="Yxw-Ml-Viq"/>
+                        <outletCollection property="botoesRespostas" destination="l4q-gS-TkC" collectionClass="NSMutableArray" id="0n8-eV-AhN"/>
+                        <outletCollection property="botoesRespostas" destination="3vr-zp-g4B" collectionClass="NSMutableArray" id="M7n-dI-04l"/>
+                        <outletCollection property="botoesRespostas" destination="ECw-sW-2YB" collectionClass="NSMutableArray" id="Ccr-BN-6yh"/>
+                        <segue destination="41W-av-ShF" kind="show" identifier="irParaTelaDesempenho" destinationCreationSelector="irParaTelaDesempenho" id="Hvg-uI-kqp"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="cCI-Pe-wtN" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="1086.818181818182" y="173.84937238493725"/>
+        </scene>
+        <!--Desempenho View Controller-->
+        <scene sceneID="4ka-gL-eNf">
+            <objects>
+                <viewController id="41W-av-ShF" customClass="DesempenhoViewController" customModule="ChessQuiz" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="cbR-DS-trU">
+                        <rect key="frame" x="0.0" y="0.0" width="440" height="884"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Você finalizou o Chess Quiz!" textAlignment="center" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="uTl-Yz-3yz">
+                                <rect key="frame" x="64" y="174" width="312" height="76.666666666666686"/>
+                                <fontDescription key="fontDescription" type="system" weight="semibold" pointSize="32"/>
+                                <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Você acertou 2 de 10 questões" textAlignment="center" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Fue-b9-XnI">
+                                <rect key="frame" x="64" y="350.66666666666669" width="312" height="76.666666666666686"/>
+                                <fontDescription key="fontDescription" type="system" weight="semibold" pointSize="32"/>
+                                <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="6VQ-vA-mNP">
+                                <rect key="frame" x="64" y="601.33333333333337" width="312" height="62"/>
+                                <color key="backgroundColor" red="0.45490196078431372" green="0.19607843137254902" blue="1" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="62" id="EIC-gE-kzK"/>
+                                </constraints>
+                                <color key="tintColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="plain" title="Reiniciar Quiz">
+                                    <fontDescription key="titleFontDescription" type="system" pointSize="22"/>
+                                </buttonConfiguration>
+                                <connections>
+                                    <segue destination="BYZ-38-t0r" kind="show" id="cvK-WW-oju"/>
+                                </connections>
+                            </button>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Percentual final: 20%" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="rZI-y8-7Qz">
+                                <rect key="frame" x="64" y="499.33333333333326" width="312" height="32"/>
+                                <fontDescription key="fontDescription" type="system" weight="semibold" pointSize="26"/>
+                                <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="E38-lj-WAD"/>
+                        <color key="backgroundColor" red="0.32156862745098036" green="0.11764705882352941" blue="0.76078431372549016" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                        <constraints>
+                            <constraint firstItem="E38-lj-WAD" firstAttribute="trailing" secondItem="rZI-y8-7Qz" secondAttribute="trailing" constant="64" id="1xB-cu-Clc"/>
+                            <constraint firstItem="Fue-b9-XnI" firstAttribute="top" secondItem="uTl-Yz-3yz" secondAttribute="bottom" constant="72" id="3fb-kB-kQy"/>
+                            <constraint firstItem="rZI-y8-7Qz" firstAttribute="leading" secondItem="E38-lj-WAD" secondAttribute="leading" constant="64" id="3ny-Yt-Dn9"/>
+                            <constraint firstItem="6VQ-vA-mNP" firstAttribute="leading" secondItem="E38-lj-WAD" secondAttribute="leading" constant="64" id="4Jx-o1-7ZW"/>
+                            <constraint firstItem="rZI-y8-7Qz" firstAttribute="top" secondItem="Fue-b9-XnI" secondAttribute="bottom" constant="90" id="AK4-yV-vac"/>
+                            <constraint firstItem="rZI-y8-7Qz" firstAttribute="top" secondItem="Fue-b9-XnI" secondAttribute="bottom" constant="72" id="Mly-ML-jty"/>
+                            <constraint firstItem="E38-lj-WAD" firstAttribute="trailing" secondItem="uTl-Yz-3yz" secondAttribute="trailing" constant="64" id="Qcg-qb-wal"/>
+                            <constraint firstItem="E38-lj-WAD" firstAttribute="trailing" secondItem="Fue-b9-XnI" secondAttribute="trailing" constant="64" id="Tz6-rt-NDm"/>
+                            <constraint firstItem="Fue-b9-XnI" firstAttribute="leading" secondItem="cbR-DS-trU" secondAttribute="leading" constant="64" id="UOW-Bu-8yJ"/>
+                            <constraint firstItem="6VQ-vA-mNP" firstAttribute="top" secondItem="rZI-y8-7Qz" secondAttribute="bottom" constant="72" id="WHn-Ht-Gqz"/>
+                            <constraint firstItem="Fue-b9-XnI" firstAttribute="top" secondItem="uTl-Yz-3yz" secondAttribute="bottom" constant="100" id="XZ7-RK-6Kx"/>
+                            <constraint firstItem="uTl-Yz-3yz" firstAttribute="top" secondItem="E38-lj-WAD" secondAttribute="top" constant="112" id="YTo-HY-K9C"/>
+                            <constraint firstItem="6VQ-vA-mNP" firstAttribute="top" secondItem="rZI-y8-7Qz" secondAttribute="bottom" constant="70" id="iIY-KL-Y3Y"/>
+                            <constraint firstItem="E38-lj-WAD" firstAttribute="trailing" secondItem="6VQ-vA-mNP" secondAttribute="trailing" constant="64" id="nxF-pG-7zQ"/>
+                            <constraint firstItem="uTl-Yz-3yz" firstAttribute="leading" secondItem="E38-lj-WAD" secondAttribute="leading" constant="64" id="oaA-Z2-0yx"/>
+                        </constraints>
+                    </view>
+                    <navigationItem key="navigationItem" id="0nU-7A-5uh"/>
+                    <connections>
+                        <outlet property="botaoReiniciarQuiz" destination="6VQ-vA-mNP" id="0fA-2w-iY7"/>
+                        <outlet property="percentualLabel" destination="rZI-y8-7Qz" id="wTb-Yy-eDT"/>
+                        <outlet property="resultadoLabel" destination="Fue-b9-XnI" id="rrT-Rh-Mif"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="jhl-25-YAL" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="2178" y="174"/>
+        </scene>
+        <!--View Controller-->
+        <scene sceneID="tne-QT-ifu">
+            <objects>
+                <viewController id="BYZ-38-t0r" customClass="ViewController" customModule="ChessQuiz" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" opaque="NO" contentMode="scaleToFill" id="8bC-Xf-vdC">
+                        <rect key="frame" x="0.0" y="0.0" width="440" height="884"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <button opaque="NO" contentMode="scaleToFill" fixedFrame="YES" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="gKa-gh-x6X">
+                                <rect key="frame" x="43" y="556" width="355" height="84"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <color key="backgroundColor" red="0.45490196078431372" green="0.19607843137254902" blue="1" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                                <color key="tintColor" systemColor="systemBackgroundColor"/>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="plain" title="Iniciar Quiz"/>
+                                <connections>
+                                    <action selector="botaoPressionado:" destination="BYZ-38-t0r" eventType="touchUpInside" id="6kd-k3-Nm9"/>
+                                    <segue destination="dER-uz-is1" kind="show" identifier="irParaTelaDesempenho" id="QXe-xj-oYg"/>
+                                </connections>
+                            </button>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" image="chessQuiz" translatesAutoresizingMaskIntoConstraints="NO" id="F2G-B2-Fbg">
+                                <rect key="frame" x="-29" y="221" width="498" height="310"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                            </imageView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="6Tk-OE-BBY"/>
+                        <color key="backgroundColor" red="0.32156862745098036" green="0.11764705882352941" blue="0.76078431372549016" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                    </view>
+                    <navigationItem key="navigationItem" id="b2E-Li-937"/>
+                    <connections>
+                        <outlet property="botaoIniciarQuiz" destination="gKa-gh-x6X" id="itQ-dQ-JXF"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="dkx-z0-nzr" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="14" y="174"/>
+        </scene>
+        <!--Navigation Controller-->
+        <scene sceneID="h4F-ka-rJi">
+            <objects>
+                <navigationController automaticallyAdjustsScrollViewInsets="NO" id="cFi-ZI-yQ4" sceneMemberID="viewController">
+                    <toolbarItems/>
+                    <navigationBar key="navigationBar" contentMode="scaleToFill" id="D6K-7b-vcB">
+                        <autoresizingMask key="autoresizingMask"/>
+                    </navigationBar>
+                    <nil name="viewControllers"/>
+                    <connections>
+                        <segue destination="BYZ-38-t0r" kind="relationship" relationship="rootViewController" id="bxO-MX-c4y"/>
+                    </connections>
+                </navigationController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="M3K-Ft-PHU" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="-1079" y="174"/>
+        </scene>
+    </scenes>
+    <inferredMetricsTieBreakers>
+        <segue reference="QXe-xj-oYg"/>
+        <segue reference="cvK-WW-oju"/>
+    </inferredMetricsTieBreakers>
+    <resources>
+        <image name="chessQuiz" width="480" height="400"/>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
+</document>
